@@ -4,7 +4,6 @@
 
 📍 Bhilai, Chhattisgarh, India
 📧 [sonisamiksha1@gmail.com](mailto:sonisamiksha1@gmail.com)
-📱 +91 7489117960
 💼 LinkedIn: https://linkedin.com/in/samiksha-soni-067a92239
 🌐 Portfolio: https://samiksha14p3.github.io/samiksha-portfolio/
 
